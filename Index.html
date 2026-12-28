@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shlok Cinemetic | Cinematographer in Satara</title>
+<meta name="claude:search" content="Portfolio and booking website for Shlok Cinemetic, a videography and cinematography brand. Visitors browse services and work, send a booking enquiry on WhatsApp and pay by UPI QR. Black and gold mobile-first design.">
+<meta name="description" content="Wedding, pre-wedding, automotive and event cinematography and video editing in Satara, Maharashtra.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080808">
+<link rel="icon" href="media/logo.jpg"><link rel="apple-touch-icon" href="media/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080808;--bg2:#111;--gold:#D4AF37;--white:#fff;--text:#CFCFCF;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(64px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;color:var(--white);line-height:1.1;font-weight:600}
+h2{font-size:2.2rem;margin-bottom:14px}h3{font-size:1.5rem}
+a{color:var(--gold)}img,video{max-width:100%}
+section{padding:56px 20px;max-width:760px;margin:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:var(--bg)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--white);text-decoration:none;font:600 1.1rem "Cormorant Garamond",serif}
+.logo img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+#burger{width:48px;height:48px;background:none;border:0;cursor:pointer}
+#burger i{display:block;width:24px;height:2px;background:var(--gold);margin:6px auto;transition:.25s}
+.open #burger i:first-child{transform:translateY(4px) rotate(45deg)}.open #burger i:last-child{transform:translateY(-4px) rotate(-45deg)}
+nav{position:fixed;inset:calc(64px + env(safe-area-inset-top,0px)) 0 0;z-index:19;background:var(--bg);display:none;flex-direction:column;justify-content:center;align-items:center;gap:8px;overflow:auto}
+.open nav{display:flex}nav a{font:500 2rem "Cormorant Garamond",serif;color:var(--white);text-decoration:none;padding:6px 40px}
+.hero{position:relative;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;flex-direction:column;justify-content:flex-end;padding:40px 24px;overflow:hidden;text-align:center}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;animation:zoom 9s ease-out both}
+@keyframes zoom{from{transform:scale(1.12)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0803 20%,#080808 85%)}
+.hero>*:not(.bg){position:relative;z-index:1}
+.frame{position:absolute!important;inset:16px;pointer-events:none;--c:linear-gradient(var(--gold),var(--gold));background:var(--c) 0 0/32px 1px,var(--c) 0 0/1px 32px,var(--c) 100% 0/32px 1px,var(--c) 100% 0/1px 32px,var(--c) 0 100%/32px 1px,var(--c) 0 100%/1px 32px,var(--c) 100% 100%/32px 1px,var(--c) 100% 100%/1px 32px;background-repeat:no-repeat}
+h1{font-size:clamp(2.6rem,13vw,4.5rem);animation:focus 1.4s ease both}
+@keyframes focus{from{opacity:0;filter:blur(10px)}}
+.hero h3{color:var(--gold);margin:14px 0;font-size:1.3rem}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:10px 16px;margin-top:12px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 .95rem Manrope,sans-serif;text-decoration:none;cursor:pointer;border-radius:4px;touch-action:manipulation}
+.gold{background:var(--gold);color:#080808}.green{background:#25D366;border-color:#25D366;color:#06210f;min-height:60px;font-size:1.05rem}
+.btn:disabled{opacity:.45}
+.alt{background:var(--bg2);max-width:none}.alt>*{max-width:720px;margin-left:auto;margin-right:auto}
+ul{list-style:none}.ticks li{padding:10px 0;border-bottom:1px solid #2a2a2a}
+.slot{position:relative;background:#181818;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.75rem;color:#999;padding:10px;overflow:hidden;overflow-wrap:anywhere}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.svc{margin-top:36px}.svc .slot{aspect-ratio:4/3;margin-bottom:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.filters button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #333;background:none;color:var(--text);font:600 .8rem Manrope,sans-serif}
+.filters button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#grid button{aspect-ratio:1;border:0;color:#aaa;font-family:inherit;cursor:pointer}
+#grid b{position:absolute;bottom:0;left:0;right:0;padding:8px;background:#000b;color:#fff;font-size:.75rem}
+.play{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);display:grid;place-items:center;position:absolute;top:12px;right:12px;z-index:1;background:#0008}
+dialog{width:100%;height:100%;max-width:100%;max-height:100%;border:0;background:#000;color:#fff;padding:calc(12px + env(safe-area-inset-top,0px)) 12px calc(12px + env(safe-area-inset-bottom,0px))}
+dialog video,dialog>div>img{width:100%;max-height:75vh;object-fit:contain}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:center}
+.stats strong{display:block;font:600 3rem "Cormorant Garamond",serif;color:var(--gold)}
+.pay{border:1px solid var(--gold);padding:20px;text-align:center}
+#qr{width:min(100%,280px);aspect-ratio:405/497;margin:auto;background:#d3d3d3;color:#333}
+#qr img{object-fit:contain;background:#d3d3d3}
+label{display:block;margin-top:14px;font-size:.9rem}
+input,select,textarea{width:100%;min-height:50px;margin-top:4px;padding:12px;background:var(--bg);color:#fff;border:1px solid #333;border-radius:4px;font:400 16px Manrope,sans-serif}
+footer{text-align:center;padding:48px 20px;border-top:1px solid #2a2a2a}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media(min-width:760px){#grid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;padding-bottom:76px}
+h2::after{content:"";display:block;width:48px;height:2px;background:var(--gold);margin-top:10px}
+input,select,textarea{-webkit-appearance:none;appearance:none}input[type=date]{display:block}
+.svc{border:1px solid #2a2a2a;border-radius:12px;padding:12px;background:var(--bg)}.svc .slot{border-radius:8px}
+#grid button{-webkit-appearance:none;border-radius:8px}
+.btn:active,#grid button:active{transform:scale(.97)}
+.rv{opacity:0;transform:translateY(24px);transition:.6s}.rv.in{opacity:1;transform:none}
+#bar{position:fixed;left:0;right:0;bottom:0;z-index:15;display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:#080808f2;border-top:1px solid #2a2a2a}
+#bar .btn{margin:0;min-height:48px}
+.row{display:flex;gap:8px}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#home"><img src="media/logo.jpg" alt="" onerror="this.remove()">SHLOK CINEMETIC</a><button id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></header>
+<nav></nav>
+
+<div class="hero" id="home">
+<img class="bg" src="media/thar.jpg" alt=""><div class="frame"></div>
+<h1>SHLOK<br>CINEMETIC</h1>
+<h3>“WE DON’T JUST SHOOT VIDEOS, WE CAPTURE EMOTIONS.”</h3>
+<p>Turning your precious moments into cinematic memories.</p>
+<a class="btn gold" href="#portfolio">EXPLORE PORTFOLIO</a><a class="btn" href="#contact">BOOK YOUR SHOOT</a>
+</div>
+
+<section id="about">
+<h2>ABOUT SHLOK CINEMETIC</h2><img src="media/logo.jpg" alt="Shlok Cinematic logo" width="140" height="140" style="border-radius:50%;display:block;margin:0 0 16px">
+<p>Every frame tells a story. Every moment deserves to be remembered. At Shlok Cinemetic, we transform your beautiful moments into cinematic memories through professional shooting, creative storytelling and high-quality editing.</p>
+<ul class="ticks"><li>Professional Video Shooting</li><li>Cinematic Video Editing</li><li>Creative Storytelling</li><li>Event Coverage</li></ul>
+<p style="margin-top:14px">Run by <a href="https://instagram.com/visuals_shlok" target="_blank" rel="noopener">@visuals_shlok</a> in Satara.</p>
+</section>
+
+<section id="services" class="alt"><h2>OUR SERVICES</h2><div id="svc"></div></section>
+
+<section id="portfolio"><h2>OUR PORTFOLIO</h2><div class="filters" id="filters"></div><div id="grid"></div></section>
+
+<section class="alt"><div class="stats" id="stats"></div></section>
+
+<section id="payment">
+<h2>MAKE A PAYMENT</h2>
+<div class="pay">
+<div class="slot" id="qr">Your UPI QR code appears here<br>(media/qr.png)<img src="media/qr.png" alt="UPI QR code for Shlok Cinemetic" onerror="this.remove()"></div>
+<p style="margin-top:14px">Payee: Shlok Kishor Pawar</p>
+<p>UPI ID: <b id="upi" style="color:#fff;user-select:all;overflow-wrap:anywhere"></b></p>
+<button class="btn" id="copy">COPY UPI ID</button>
+<p style="margin-top:18px;color:#fff">SCAN &amp; PAY USING ANY UPI APP</p>
+<p style="margin-top:8px">AFTER PAYMENT, TAKE A SCREENSHOT AND CLICK ON THE WHATSAPP ICON BELOW TO SEND YOUR PAYMENT SCREENSHOT.</p>
+<a class="btn green" id="paid" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 0 1-13 8l-5 1 1.5-4.5A9 9 0 1 1 21 12Z"/></svg>SEND PAYMENT SCREENSHOT</a>
+<p style="margin-top:10px;font-size:.85rem">Attach the screenshot yourself in WhatsApp. We confirm payments manually.</p>
+</div>
+</section>
+
+<section id="contact" class="alt">
+<h2>LET’S CREATE SOMETHING CINEMATIC.</h2>
+<p>Have a special moment or an event coming up? Let’s make it unforgettable.</p>
+<form id="form">
+<label>Name<input name="Name" required autocomplete="name"></label>
+<label>WhatsApp number<input name="WhatsApp" type="tel" required pattern="[+0-9 ]{10,16}" title="Enter 10 to 15 digits" autocomplete="tel"></label>
+<label>Shoot type<select name="Shoot type" id="type" required><option value="">Choose a service</option></select></label>
+<label>Event date<input name="Event date" type="date" id="date" required></label>
+<label>Location<input name="Location" required></label>
+<label>Message<textarea name="Message" rows="3"></textarea></label>
+<button class="btn gold">BOOK NOW</button>
+<p id="sent" role="status"></p>
+</form>
+<a class="btn" id="chat" target="_blank" rel="noopener">CONTACT ON WHATSAPP</a>
+<a class="btn" href="https://instagram.com/shlok_cinemetic" target="_blank" rel="noopener">FOLLOW ON INSTAGRAM</a>
+<a class="btn" href="#form">BOOK YOUR SHOOT</a>
+<p style="margin-top:20px">WhatsApp: <span id="num"></span><br>Instagram: @shlok_cinemetic<br>Satara, Maharashtra, India</p>
+</section>
+
+<footer><h3>SHLOK CINEMETIC</h3><p>“CAPTURED MOMENTS, ENDLESS MEMORIES.”</p><p>Professional Cinematography, Videography and Editing</p><p><a href="https://instagram.com/shlok_cinemetic" target="_blank" rel="noopener">Instagram</a> &nbsp; <a id="foot" target="_blank" rel="noopener">WhatsApp</a></p><p>Satara, Maharashtra.</p><p style="font-size:.75rem;margin-top:16px">© 2026 SHLOK CINEMETIC. ALL RIGHTS RESERVED.</p></footer>
+
+<div id="bar"><a class="btn gold" href="#contact">BOOK YOUR SHOOT</a><a class="btn green" id="bwa" style="min-height:48px" target="_blank" rel="noopener">WHATSAPP</a></div>
+
+<dialog id="player"><button class="btn" id="close">Close</button><div id="stage"></div><div class="row"><button class="btn" id="prev">‹ Previous</button><button class="btn" id="next">Next ›</button></div></dialog>
+
+<script>
+/* ===== OWNER SETTINGS: edit only this block ===== */
+const PHONE='918149007911';          // verify this number before going live
+const UPI='8149007911@fam';                        // e.g. 'name@bank'
+const STATS={'Total shoots':39,'Months experience':null,'Video projects':null};
+/* [category, title, photo or video file, optional cover image for videos] */
+const WORK=[
+['automotive','Thar off-road shoot','media/thar.jpg'],
+['wedding','Wedding rituals','media/wedding.jpg'],
+['couple','Engagement shoot','media/couple.jpg'],
+['automotive','Royal Enfield shoot','media/enfield.jpg'],
+['automotive','Scorpio dust shoot','media/scorpio.jpg'],
+['events','Stage performance','media/dance.jpg'],
+['cinematic reels','Sugarcane and village life','media/village.jpg'],
+['wedding','Wedding venue','media/mandap.jpg'],
+['automotive','Thar on the hills','media/thar-hill.jpg'],
+['wedding','Groom moments','media/groom.jpg'],
+['cinematic reels','Hill road ride','media/road.jpg'],
+['events','Celebration','media/celebration.jpg'],
+['cinematic reels','Palace arch','media/arch.jpg'],
+['events','Social media poster','media/poster.jpg']];
+/* ===== end of settings ===== */
+const SERVICES=[
+['Wedding Cinematography','Wedding films, highlights, reels and memories.'],
+['Pre-Wedding & Couple Shoots','Romantic videos, couple photography, black and white shoots and creative storytelling.'],
+['Birthday & Special Events','Birthday reels, celebration videos and special occasion coverage.'],
+['Automotive Cinematography','Car reels, bike shoots and automotive promotional videos.'],
+['Social Media Content','Instagram reels, business ads, promos and creator content.'],
+['Traditional & Event Shoots','Cultural events, religious functions, stage coverage and ceremonies.']];
+const $=s=>document.querySelector(s);
+const wa=t=>'https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);
+const img=(src,alt)=>`<img src="${src}" alt="${alt}" loading="lazy" onerror="this.remove()">`;
+
+$('nav').innerHTML=['Home','About','Services','Portfolio','Payment','Contact'].map(n=>`<a href="#${n.toLowerCase()}">${n}</a>`).join('');
+const menu=o=>{document.body.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';$('#burger').setAttribute('aria-expanded',o)};
+$('#burger').onclick=()=>menu(!document.body.classList.contains('open'));
+$('nav').onclick=e=>{if(e.target.tagName==='A')menu(false)};
+
+const PHOTOS=['wedding','couple',null,'thar-hill','poster','dance'];
+SERVICES.forEach(([n,d],i)=>{
+const f=`media/${PHOTOS[i]||'birthday'}.jpg`;
+$('#svc').insertAdjacentHTML('beforeend',`<article class="svc"><div class="slot">${PHOTOS[i]?'':'Birthday photo coming soon'}${PHOTOS[i]?img(f,n):''}</div><h3>${n}</h3><p>${d}</p><a class="btn" target="_blank" rel="noopener" href="${wa(`Hello Shlok Cinemetic, I would like to enquire about ${n}.`)}">BOOK THIS SERVICE</a></article>`);
+$('#type').add(new Option(n))});
+
+let cur=[],at=0;
+function open(i){at=(i+cur.length)%cur.length;const [,title,src]=cur[at];
+$('#stage').innerHTML=/\.(mp4|webm|mov)$/i.test(src)?`<video src="${src}" controls playsinline autoplay></video>`:`<img src="${src}" alt="${title}">`;
+$('#stage').firstChild.onerror=()=>$('#stage').textContent=`This file is not available yet: ${src}`}
+$('#prev').onclick=()=>open(at-1);$('#next').onclick=()=>open(at+1);
+let sx=0;$('#stage').ontouchstart=e=>sx=e.touches[0].clientX;
+$('#stage').ontouchend=e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)open(at+(d<0?1:-1))};
+function show(cat){
+$('#grid').innerHTML='';
+const list=WORK.filter(w=>cat==='all'||w[0]===cat);
+list.forEach(([c,title,src,cover])=>{
+const video=/\.(mp4|webm|mov)$/i.test(src),b=document.createElement('button');
+b.className='slot';
+b.innerHTML=`Add ${src}${img(cover||src,title)}${video?'<span class="play">▶</span>':''}<b>${title}</b>`;
+b.onclick=()=>{cur=list;open(list.indexOf(cur.find(w=>w[2]===src)));$('#player').showModal()};
+$('#grid').append(b)});
+if(!list.length)$('#grid').textContent='No work in this category yet.';
+document.querySelectorAll('#filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===cat))}
+['all','wedding','couple','automotive','events','cinematic reels'].forEach(c=>{
+const b=document.createElement('button');b.dataset.c=c;b.textContent=c.toUpperCase();b.onclick=()=>show(c);$('#filters').append(b)});
+show('all');
+$('#close').onclick=()=>$('#player').close();
+$('#player').onclose=()=>$('#stage').innerHTML='';
+
+$('#stats').innerHTML=Object.entries({...STATS,Services:6}).filter(([,v])=>v!==null).map(([k,v])=>`<div><strong data-v="${v??''}">${v===null?'–':0}</strong>${k}</div>`).join('');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,v=+el.dataset.v;let i=0;const step=()=>{el.textContent=Math.round(v*++i/40)+(el.nextSibling.textContent==='Services'?'+':'');if(i<40)requestAnimationFrame(step)};step()}));
+document.querySelectorAll('[data-v]:not([data-v=""])').forEach(e=>io.observe(e));
+
+$('#upi').textContent=UPI||'not added yet';
+$('#copy').disabled=!UPI;
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(UPI);$('#copy').textContent='UPI ID copied'}catch{$('#copy').textContent='Press and hold the ID above to copy'}};
+$('#paid').href=wa('Hello Shlok Cinemetic, I have completed the payment. I am sending my payment screenshot.');
+$('#bwa').href=$('#chat').href=$('#foot').href=wa('Hello Shlok Cinemetic, I would like to know more.');
+$('#num').textContent='+'+PHONE.slice(0,2)+' '+PHONE.slice(2);
+$('#date').min=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('#form').onsubmit=e=>{
+e.preventDefault();
+const url=wa('Hello Shlok Cinemetic, I want to book a shoot.\n'+[...new FormData(e.target)].map(([k,v])=>`${k}: ${v||'-'}`).join('\n'));
+const a=Object.assign(document.createElement('a'),{href:url,target:'_blank',rel:'noopener'});
+document.body.append(a);a.click();a.remove();
+$('#sent').innerHTML=`Press send in WhatsApp to complete your enquiry. <a href="${url}" target="_blank" rel="noopener">WhatsApp didn’t open? Tap here.</a>`};
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}));
+document.querySelectorAll('h2,.svc,.pay').forEach(e=>{e.classList.add('rv');rv.observe(e)});
+</script>
+</body>
+</html>
